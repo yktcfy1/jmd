@@ -56772,6 +56772,9 @@
 	<programme channel="newtv超级综艺" start="20261213190600 +0800" stop="20261213202200 +0800">
 		<title lang="zh">你好时光 第二季</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261213202200 +0800" stop="20261213213900 +0800">
+		<title lang="zh">开门大吉</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56817,6 +56820,12 @@
 	<programme channel="newtv超级体育" start="20261213190000 +0800" stop="20261213193000 +0800">
 		<title lang="zh">体育新闻</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261213193000 +0800" stop="20261213200000 +0800">
+		<title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 挪威斯塔万格站 多项决赛（录播）2</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261213200000 +0800" stop="20261213220000 +0800">
+		<title lang="zh">WTT总决赛2026-女单决赛、男单决赛</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56861,6 +56870,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261213183900 +0800" stop="20261213200900 +0800">
 		<title lang="zh">生死下一秒</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261213200900 +0800" stop="20261213212500 +0800">
+		<title lang="zh">重装机甲</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56942,6 +56954,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261213185000 +0800" stop="20261213193800 +0800">
 		<title lang="zh">33_兰香如故</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261213193800 +0800" stop="20261213202500 +0800">
+		<title lang="zh">34_兰香如故</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261213202500 +0800" stop="20261213211200 +0800">
+		<title lang="zh">35_兰香如故</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261213211200 +0800" stop="20261213215300 +0800">
+		<title lang="zh">42_叛逆者</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57575,6 +57596,18 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261213183000 +0800" stop="20261213191500 +0800">
 		<title lang="zh">02_女人的抗战</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261213191500 +0800" stop="20261213194500 +0800">
+		<title lang="zh">珍膳私享特膳粉第十期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261213194500 +0800" stop="20261213203100 +0800">
+		<title lang="zh">03_女人的抗战</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261213203100 +0800" stop="20261213211600 +0800">
+		<title lang="zh">04_女人的抗战</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261213211600 +0800" stop="20261213214600 +0800">
+		<title lang="zh">珍膳私享特膳粉第十期</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
