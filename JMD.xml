@@ -16905,6 +16905,9 @@
 	<programme channel="咪咕综合体育" start="20261213190000 +0800" stop="20261213214000 +0800">
 		<title lang="zh">足球世界-26/27赛季 意甲 第15轮 拉齐奥-罗马 直播</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261213214500 +0800" stop="20261213000000 +0800">
+		<title lang="zh">英超赛场-26/27赛季 英超 第15轮 阿森纳-伯恩茅斯 直播</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -16958,6 +16961,12 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261213191500 +0800" stop="20261213213500 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第13轮 南京同曦宙光-上海久事 直播</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261213213500 +0800" stop="20261213214500 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261213214500 +0800" stop="20261213000000 +0800">
+		<title lang="zh">小众项目-26/27赛季国际马联场地障碍世界杯 西欧联赛里昂站</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -56775,6 +56784,12 @@
 	<programme channel="newtv超级综艺" start="20261213202200 +0800" stop="20261213213900 +0800">
 		<title lang="zh">开门大吉</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261213213900 +0800" stop="20261213222900 +0800">
+		<title lang="zh">远山之约</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261213222900 +0800" stop="20261213232900 +0800">
+		<title lang="zh">国音正青春</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56826,6 +56841,9 @@
 	<programme channel="newtv超级体育" start="20261213200000 +0800" stop="20261213220000 +0800">
 		<title lang="zh">WTT总决赛2026-女单决赛、男单决赛</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261213220000 +0800" stop="20261213000000 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第15轮（国际米兰—都灵）</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56873,6 +56891,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261213200900 +0800" stop="20261213212500 +0800">
 		<title lang="zh">重装机甲</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261213212500 +0800" stop="20261213235400 +0800">
+		<title lang="zh">变形金刚2 卷土重来</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56963,6 +56984,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261213211200 +0800" stop="20261213215300 +0800">
 		<title lang="zh">42_叛逆者</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261213215300 +0800" stop="20261213223700 +0800">
+		<title lang="zh">43_叛逆者</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261213223700 +0800" stop="20261213232300 +0800">
+		<title lang="zh">01_激情的岁月</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57608,6 +57635,12 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261213211600 +0800" stop="20261213214600 +0800">
 		<title lang="zh">珍膳私享特膳粉第十期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261213214600 +0800" stop="20261213223100 +0800">
+		<title lang="zh">05_女人的抗战</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261213223100 +0800" stop="20261213230800 +0800">
+		<title lang="zh">三王圣果有机刺梨汁好物推荐</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
