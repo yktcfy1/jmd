@@ -10038,6 +10038,12 @@
 	<programme channel="咪咕综合体育" start="20261214082500 +0800" stop="20261214100000 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第5轮 上海久事-广东东阳光</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261214100500 +0800" stop="20261214103000 +0800">
+		<title lang="zh">欧陆足球版图-英超特辑</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261214103500 +0800" stop="20261214121000 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第7轮 北京控股-新疆广汇能源</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -10067,6 +10073,18 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261214090500 +0800" stop="20261214094000 +0800">
 		<title lang="zh">国球荣耀-2026WTT香港总决赛 混双1/4决赛 林锺勋/申裕斌-雨果/高桥b7布鲁娜</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261214094500 +0800" stop="20261214102500 +0800">
+		<title lang="zh">谁羽争锋-2026BWF中国香港羽毛球公开赛 混双半决赛 冯彦哲/黄东萍-吴埙阀/赖洁敏</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261214103000 +0800" stop="20261214112500 +0800">
+		<title lang="zh">谁羽争锋-2026BWF中国香港羽毛球公开赛 混双决赛 冯彦哲/黄东萍-蒋振邦/魏雅欣</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261214112500 +0800" stop="20261214113000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261214113000 +0800" stop="20261214143000 +0800">
+		<title lang="zh">UFC格斗之夜295期 主赛</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -31125,6 +31143,9 @@
 	<programme channel="newtv超级综艺" start="20261214080400 +0800" stop="20261214105500 +0800">
 		<title lang="zh">中国唱将2026</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261214105500 +0800" stop="20261214121200 +0800">
+		<title lang="zh">星光大道</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -31158,6 +31179,9 @@
 	<programme channel="newtv超级体育" start="20261214090100 +0800" stop="20261214103100 +0800">
 		<title lang="zh">国际足球赛场-26-27赛季英超联赛第15轮 利物浦—利兹联（4K）</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261214103100 +0800" stop="20261214120000 +0800">
+		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第13轮 山西汾酒—青岛崂山啤酒</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -31175,6 +31199,12 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261214082000 +0800" stop="20261214094800 +0800">
 		<title lang="zh">晨星</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261214094800 +0800" stop="20261214111100 +0800">
+		<title lang="zh">疾速反击</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261214111100 +0800" stop="20261214123500 +0800">
+		<title lang="zh">绝对忠诚之国家利益</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -31217,6 +31247,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261214091400 +0800" stop="20261214095900 +0800">
 		<title lang="zh">14_中流击水</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261214100400 +0800" stop="20261214105000 +0800">
+		<title lang="zh">16_问心2</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261214105000 +0800" stop="20261214113600 +0800">
+		<title lang="zh">17_问心2</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261214113600 +0800" stop="20261214122200 +0800">
+		<title lang="zh">18_问心2</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -31811,6 +31850,12 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261214093200 +0800" stop="20261214101800 +0800">
 		<title lang="zh">09_孤战</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261214101800 +0800" stop="20261214105300 +0800">
+		<title lang="zh">神飞航天研发太空一眼亮蓝莓叶黄素酯固体饮料-渠道（右）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261214105300 +0800" stop="20261214113800 +0800">
+		<title lang="zh">10_孤战</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
