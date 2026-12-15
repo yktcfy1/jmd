@@ -16788,6 +16788,9 @@
 	<programme channel="咪咕综合体育" start="20261215214000 +0800" stop="20261215232000 +0800">
 		<title lang="zh">足球世界-26/27赛季 西甲 第15轮 马德里竞技-皇家贝蒂斯</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261215232500 +0800" stop="20261215000000 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第8轮 南京同曦宙光-江苏肯帝亚</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -16847,6 +16850,12 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261215213500 +0800" stop="20261215214500 +0800">
 		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261215214500 +0800" stop="20261215215500 +0800">
+		<title lang="zh">巨星面对面网球篇斯瓦泰克</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261215220000 +0800" stop="20261215000000 +0800">
+		<title lang="zh">小众项目-26/27赛季国际马联场地障碍世界杯 西欧联赛斯图加特站</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -55482,6 +55491,9 @@
 	<programme channel="newtv超级综艺" start="20261215211600 +0800" stop="20261215221600 +0800">
 		<title lang="zh">国音正青春</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261215221600 +0800" stop="20261215234100 +0800">
+		<title lang="zh">国风超有戏b7寻风季</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -55554,6 +55566,12 @@
 	<programme channel="newtv超级体育" start="20261215213000 +0800" stop="20261215223500 +0800">
 		<title lang="zh">体育世界</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261215223500 +0800" stop="20261215233500 +0800">
+		<title lang="zh">实况录像-WTT总决赛2026 比赛 2</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261215233500 +0800" stop="20261215000500 +0800">
+		<title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛 中国香港站</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -55598,6 +55616,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261215202200 +0800" stop="20261215221700 +0800">
 		<title lang="zh">西虹市首富</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261215221700 +0800" stop="20261215005200 +0800">
+		<title lang="zh">变形金刚3</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -55688,6 +55709,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261215212000 +0800" stop="20261215220200 +0800">
 		<title lang="zh">07_激情的岁月</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261215220200 +0800" stop="20261215224700 +0800">
+		<title lang="zh">08_激情的岁月</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261215224700 +0800" stop="20261215232800 +0800">
+		<title lang="zh">09_激情的岁月</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261215232800 +0800" stop="20261215001400 +0800">
+		<title lang="zh">10_激情的岁月</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -56336,6 +56366,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261215211100 +0800" stop="20261215215600 +0800">
 		<title lang="zh">16_女人的抗战</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261215215600 +0800" stop="20261215224200 +0800">
+		<title lang="zh">17_女人的抗战</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261215224200 +0800" stop="20261215231800 +0800">
+		<title lang="zh">三王圣果有机刺梨汁好物推荐</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261215231800 +0800" stop="20261215000400 +0800">
+		<title lang="zh">18_女人的抗战</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
