@@ -17217,6 +17217,12 @@
 	<programme channel="咪咕综合体育" start="20261217144500 +0800" stop="20261217162000 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第5轮 上海久事-广东东阳光</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261217162000 +0800" stop="20261217162500 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261217162500 +0800" stop="20261217165000 +0800">
+		<title lang="zh">欧陆足球版图-英超特辑</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -17267,6 +17273,12 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261217143000 +0800" stop="20261217161000 +0800">
 		<title lang="zh">谁羽争锋-2026BWF世界巡回赛总决赛 精彩回顾2</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261217161000 +0800" stop="20261217162500 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261217162500 +0800" stop="20261217172000 +0800">
+		<title lang="zh">斯诺克纪录片In the Frame</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -56943,6 +56955,9 @@
 	<programme channel="newtv超级综艺" start="20261217143800 +0800" stop="20261217153800 +0800">
 		<title lang="zh">国音正青春</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261217153800 +0800" stop="20261217165500 +0800">
+		<title lang="zh">全民畅舞</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56991,6 +57006,12 @@
 	<programme channel="newtv超级体育" start="20261217143000 +0800" stop="20261217153000 +0800">
 		<title lang="zh">实况录像-2026/2027赛季速度滑冰世界杯 挪威斯塔万格站 1</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261217153000 +0800" stop="20261217163000 +0800">
+		<title lang="zh">2026年世界羽联世界巡回赛总决赛-3</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261217163000 +0800" stop="20261217180000 +0800">
+		<title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 决赛</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -57023,6 +57044,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261217135800 +0800" stop="20261217155500 +0800">
 		<title lang="zh">空战英豪</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261217155500 +0800" stop="20261217171600 +0800">
+		<title lang="zh">黑狱</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -57086,6 +57110,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261217144200 +0800" stop="20261217152800 +0800">
 		<title lang="zh">48_主角</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261217152800 +0800" stop="20261217161400 +0800">
+		<title lang="zh">01_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261217161400 +0800" stop="20261217165900 +0800">
+		<title lang="zh">19_黑白森林</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57704,6 +57734,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261217143500 +0800" stop="20261217152000 +0800">
 		<title lang="zh">08_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261217152000 +0800" stop="20261217155000 +0800">
+		<title lang="zh">珍膳私享特膳粉第十期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261217155000 +0800" stop="20261217163500 +0800">
+		<title lang="zh">09_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261217163500 +0800" stop="20261217170500 +0800">
+		<title lang="zh">珍膳私享特膳粉第十期</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
