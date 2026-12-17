@@ -15819,11 +15819,23 @@
 	<programme channel="咪咕综合体育" start="20261218020500 +0800" stop="20261218040000 +0800">
 		<title lang="zh">UFC格斗之夜284期 主赛</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261218040500 +0800" stop="20261218045000 +0800">
+		<title lang="zh">英超精华-26/27赛季英超第13轮</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
 	<programme channel="咪咕足球" start="20261218002000 +0800" stop="20261218024500 +0800">
 		<title lang="zh">一杆定音-2026斯诺克深圳公开赛 决赛第二阶段 吴宜泽-袁思俊</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261218024500 +0800" stop="20261218025500 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261218025500 +0800" stop="20261218035500 +0800">
+		<title lang="zh">谁羽争锋-2026BWF法国羽毛球公开赛 女单决赛 安洗莹-辛杜</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261218040500 +0800" stop="20261218060000 +0800">
+		<title lang="zh">网球世界-2026美国网球公开赛 女单第4轮 斯瓦泰克-郑钦文</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -47922,6 +47934,12 @@
 	<programme channel="newtv超级综艺" start="20261218021500 +0800" stop="20261218030100 +0800">
 		<title lang="zh">19_四喜</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261218030100 +0800" stop="20261218034600 +0800">
+		<title lang="zh">20_四喜</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261218034600 +0800" stop="20261218050300 +0800">
+		<title lang="zh">星光大道</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -47934,11 +47952,17 @@
 	<programme channel="newtv超级体育" start="20261218023600 +0800" stop="20261218040000 +0800">
 		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第13轮 山西汾酒—青岛崂山啤酒</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261218040000 +0800" stop="20261218053000 +0800">
+		<title lang="zh">实况录像-2026年世界田联钻石联赛 奥斯陆站</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
 	<programme channel="newtv超级电影" start="20261218023100 +0800" stop="20261218035900 +0800">
 		<title lang="zh">你的样子</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261218035900 +0800" stop="20261218051100 +0800">
+		<title lang="zh">石榴熟了之一拍到底</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -47954,6 +47978,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261218023800 +0800" stop="20261218032300 +0800">
 		<title lang="zh">15_铁道风云</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261218032300 +0800" stop="20261218040900 +0800">
+		<title lang="zh">16_铁道风云</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261218040900 +0800" stop="20261218045400 +0800">
+		<title lang="zh">38_辣妈正传</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -48515,6 +48545,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261218021400 +0800" stop="20261218025900 +0800">
 		<title lang="zh">10_画眉</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261218025900 +0800" stop="20261218032900 +0800">
+		<title lang="zh">珍膳私享特膳粉第十期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261218032900 +0800" stop="20261218041400 +0800">
+		<title lang="zh">11_画眉</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261218041400 +0800" stop="20261218044400 +0800">
+		<title lang="zh">珍膳私享特膳粉第十期</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
