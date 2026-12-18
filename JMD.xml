@@ -57192,6 +57192,9 @@
 	<programme channel="newtv超级综艺" start="20261218150100 +0800" stop="20261218161800 +0800">
 		<title lang="zh">开门大吉</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261218161800 +0800" stop="20261218174800 +0800">
+		<title lang="zh">味你而来拾鲜季</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -57242,6 +57245,9 @@
 	</programme>
 	<programme channel="newtv超级体育" start="20261218143000 +0800" stop="20261218153100 +0800">
 		<title lang="zh">2026年世界羽联世界巡回赛总决赛-4</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261218153100 +0800" stop="20261218170000 +0800">
+		<title lang="zh">2026国际足联U17世界杯-决赛</title>
 	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
@@ -57335,6 +57341,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261218143200 +0800" stop="20261218151300 +0800">
 		<title lang="zh">04_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261218151300 +0800" stop="20261218155500 +0800">
+		<title lang="zh">05_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261218155500 +0800" stop="20261218164900 +0800">
+		<title lang="zh">23_黑白森林</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57953,6 +57965,12 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261218144100 +0800" stop="20261218151100 +0800">
 		<title lang="zh">珍膳私享特膳粉第十期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261218151100 +0800" stop="20261218155700 +0800">
+		<title lang="zh">13_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261218155700 +0800" stop="20261218164200 +0800">
+		<title lang="zh">14_潜行者</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
