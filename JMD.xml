@@ -16578,6 +16578,12 @@
 	<programme channel="咪咕综合体育" start="20261222144500 +0800" stop="20261222162000 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第5轮 上海久事-广东东阳光</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261222162000 +0800" stop="20261222162500 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261222162500 +0800" stop="20261222165000 +0800">
+		<title lang="zh">欧陆足球版图-英超特辑</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -55563,6 +55569,9 @@
 	<programme channel="newtv超级综艺" start="20261222135000 +0800" stop="20261222154900 +0800">
 		<title lang="zh">中国唱将2026</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261222154900 +0800" stop="20261222170600 +0800">
+		<title lang="zh">国风超有戏b7寻风季</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -55611,6 +55620,9 @@
 	<programme channel="newtv超级体育" start="20261222143000 +0800" stop="20261222153000 +0800">
 		<title lang="zh">2026年世界羽联世界巡回赛总决赛-2</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261222153000 +0800" stop="20261222170000 +0800">
+		<title lang="zh">实况录像-2026/2027赛季花样滑冰大奖赛总决赛 女子单人滑</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -55646,6 +55658,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261222143000 +0800" stop="20261222162500 +0800">
 		<title lang="zh">重返中世纪</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261222162500 +0800" stop="20261222175200 +0800">
+		<title lang="zh">黄金蜘蛛城</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -55712,6 +55727,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261222143100 +0800" stop="20261222151200 +0800">
 		<title lang="zh">20_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261222151200 +0800" stop="20261222155400 +0800">
+		<title lang="zh">21_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261222155400 +0800" stop="20261222163900 +0800">
+		<title lang="zh">11_大决战</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -56327,6 +56348,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261222142700 +0800" stop="20261222151200 +0800">
 		<title lang="zh">32_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261222151200 +0800" stop="20261222154200 +0800">
+		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261222154200 +0800" stop="20261222162700 +0800">
+		<title lang="zh">33_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261222162700 +0800" stop="20261222170200 +0800">
+		<title lang="zh">美国云杉新一代强力PPC结节通-渠道（右）</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
