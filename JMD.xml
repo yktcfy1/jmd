@@ -16572,6 +16572,12 @@
 	<programme channel="咪咕综合体育" start="20261222121000 +0800" stop="20261222125500 +0800">
 		<title lang="zh">英超精华-26/27赛季英超第14轮</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261222130000 +0800" stop="20261222144000 +0800">
+		<title lang="zh">英超赛场-26/27赛季 英超 第15轮 水晶宫-曼联</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261222144500 +0800" stop="20261222162000 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第5轮 上海久事-广东东阳光</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -16619,6 +16625,12 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261222120500 +0800" stop="20261222133000 +0800">
 		<title lang="zh">国球荣耀-2026国际乒联混合团体世界杯 决赛 中国-日本</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261222133000 +0800" stop="20261222134000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261222134000 +0800" stop="20261222171500 +0800">
+		<title lang="zh">一杆定音-2026斯诺克英锦赛 半决赛 常冰玉-特鲁姆普</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -55545,6 +55557,12 @@
 	<programme channel="newtv超级综艺" start="20261222111600 +0800" stop="20261222123300 +0800">
 		<title lang="zh">越战越勇</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261222123300 +0800" stop="20261222135000 +0800">
+		<title lang="zh">开门大吉</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261222135000 +0800" stop="20261222154900 +0800">
+		<title lang="zh">中国唱将2026</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -55584,6 +55602,15 @@
 	<programme channel="newtv超级体育" start="20261222120000 +0800" stop="20261222123500 +0800">
 		<title lang="zh">体坛快讯</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261222123500 +0800" stop="20261222125800 +0800">
+		<title lang="zh">艺术里的奥林匹克</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261222125800 +0800" stop="20261222143000 +0800">
+		<title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 2</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261222143000 +0800" stop="20261222153000 +0800">
+		<title lang="zh">2026年世界羽联世界巡回赛总决赛-2</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -55613,6 +55640,12 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261222112600 +0800" stop="20261222125500 +0800">
 		<title lang="zh">我的美女室友</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261222125500 +0800" stop="20261222143000 +0800">
+		<title lang="zh">追猎行动</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261222143000 +0800" stop="20261222162500 +0800">
+		<title lang="zh">重返中世纪</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -55670,6 +55703,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261222122200 +0800" stop="20261222130800 +0800">
 		<title lang="zh">11_父辈的荣耀</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261222130800 +0800" stop="20261222134900 +0800">
+		<title lang="zh">18_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261222134900 +0800" stop="20261222143100 +0800">
+		<title lang="zh">19_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261222143100 +0800" stop="20261222151200 +0800">
+		<title lang="zh">20_我是刑警</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -56276,6 +56318,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261222122600 +0800" stop="20261222131100 +0800">
 		<title lang="zh">30_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261222131100 +0800" stop="20261222134100 +0800">
+		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261222134100 +0800" stop="20261222142700 +0800">
+		<title lang="zh">31_潜行者</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261222142700 +0800" stop="20261222151200 +0800">
+		<title lang="zh">32_潜行者</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
