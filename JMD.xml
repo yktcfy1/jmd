@@ -17346,6 +17346,9 @@
 	<programme channel="咪咕综合体育" start="20261224191500 +0800" stop="20261224205500 +0800">
 		<title lang="zh">足球世界-26/27赛季 德甲 第14轮 RB莱比锡-多特蒙德</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261224210000 +0800" stop="20261224224000 +0800">
+		<title lang="zh">足球世界-26/27赛季 西班牙国王杯 1/16决赛 萨拉戈萨-巴塞罗那</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -17417,6 +17420,9 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261224190000 +0800" stop="20261224213500 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第17轮 北京控股-青岛崂山啤酒 直播</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261224214500 +0800" stop="20261224000000 +0800">
+		<title lang="zh">小众项目-2026LGCT浪琴环球马术冠军赛 里森贝克站LGCT团体赛</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -57315,6 +57321,9 @@
 	<programme channel="newtv超级综艺" start="20261224204600 +0800" stop="20261224220200 +0800">
 		<title lang="zh">你好时光 第二季</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261224220200 +0800" stop="20261224225200 +0800">
+		<title lang="zh">远山之约</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -57380,6 +57389,12 @@
 	</programme>
 	<programme channel="newtv超级体育" start="20261224200000 +0800" stop="20261224210000 +0800">
 		<title lang="zh">实况录像-华彩2026—CMG体育记忆 4</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261224210000 +0800" stop="20261224213000 +0800">
+		<title lang="zh">2026/2027德国足球甲级联赛-第14轮集锦</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261224213000 +0800" stop="20261224223500 +0800">
+		<title lang="zh">体育世界</title>
 	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
@@ -57524,6 +57539,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261224201200 +0800" stop="20261224205800 +0800">
 		<title lang="zh">23_扫毒风暴</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261224205800 +0800" stop="20261224214300 +0800">
+		<title lang="zh">06_故乡，别来无恙</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261224214300 +0800" stop="20261224223000 +0800">
+		<title lang="zh">07_故乡，别来无恙</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261224223000 +0800" stop="20261224231700 +0800">
+		<title lang="zh">08_故乡，别来无恙</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -58169,6 +58193,12 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261224203400 +0800" stop="20261224212000 +0800">
 		<title lang="zh">10_特别行动</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261224212000 +0800" stop="20261224215000 +0800">
+		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261224215000 +0800" stop="20261224223500 +0800">
+		<title lang="zh">11_特别行动</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
