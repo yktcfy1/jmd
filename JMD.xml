@@ -56592,6 +56592,9 @@
 	<programme channel="newtv超级综艺" start="20261225141300 +0800" stop="20261225153000 +0800">
 		<title lang="zh">开门大吉</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261225153000 +0800" stop="20261225165100 +0800">
+		<title lang="zh">2027开门迎春晚</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56643,6 +56646,9 @@
 	<programme channel="newtv超级体育" start="20261225150000 +0800" stop="20261225153000 +0800">
 		<title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛总决赛 1</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261225153000 +0800" stop="20261225170000 +0800">
+		<title lang="zh">实况录像-2026年国际乒联混合团体世界杯 半决赛</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56678,6 +56684,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261225150400 +0800" stop="20261225162800 +0800">
 		<title lang="zh">重案行动之连环凶杀（普通话版）</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261225162800 +0800" stop="20261225174700 +0800">
+		<title lang="zh">沙鹰行动</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56744,6 +56753,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261225143400 +0800" stop="20261225151500 +0800">
 		<title lang="zh">32_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261225151500 +0800" stop="20261225155700 +0800">
+		<title lang="zh">33_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261225155700 +0800" stop="20261225164200 +0800">
+		<title lang="zh">23_大决战</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57362,6 +57377,12 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261225145400 +0800" stop="20261225152400 +0800">
 		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261225152400 +0800" stop="20261225160800 +0800">
+		<title lang="zh">11_烽烟尽处（4K）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261225160800 +0800" stop="20261225164300 +0800">
+		<title lang="zh">LECEA富硒钛健康高档保温杯-渠道（右）</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
