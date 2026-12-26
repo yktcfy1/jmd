@@ -16506,6 +16506,9 @@
 	<programme channel="咪咕综合体育" start="20261226144500 +0800" stop="20261226162500 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第9轮 新疆广汇能源-上海久事</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261226163000 +0800" stop="20261226165500 +0800">
+		<title lang="zh">欧陆足球版图-英超特辑</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -16559,6 +16562,15 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261226144500 +0800" stop="20261226145000 +0800">
 		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261226145000 +0800" stop="20261226154500 +0800">
+		<title lang="zh">斯诺克纪录片In the Frame</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261226154500 +0800" stop="20261226155000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261226155000 +0800" stop="20261226180500 +0800">
+		<title lang="zh">小众项目-2026粉力全开上海匹克球女双大奖赛</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -56724,6 +56736,9 @@
 	<programme channel="newtv超级体育" start="20261226142800 +0800" stop="20261226153100 +0800">
 		<title lang="zh">实况录像-2026年世界泳联短池游泳锦标赛 1</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261226153100 +0800" stop="20261226170000 +0800">
+		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第18轮 上海久事—山东高速</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56753,6 +56768,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261226132600 +0800" stop="20261226145700 +0800">
 		<title lang="zh">路尽骄阳</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261226145700 +0800" stop="20261226164200 +0800">
+		<title lang="zh">追凶十九年</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56816,6 +56834,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261226140800 +0800" stop="20261226144900 +0800">
 		<title lang="zh">36_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261226144900 +0800" stop="20261226153100 +0800">
+		<title lang="zh">37_我是刑警</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261226153100 +0800" stop="20261226161600 +0800">
+		<title lang="zh">27_大决战</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261226161600 +0800" stop="20261226170200 +0800">
+		<title lang="zh">28_大决战</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57431,6 +57458,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261226142300 +0800" stop="20261226150400 +0800">
 		<title lang="zh">15_烽烟尽处（4K）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261226150600 +0800" stop="20261226153600 +0800">
+		<title lang="zh">珍膳私享特膳粉12期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261226153600 +0800" stop="20261226162000 +0800">
+		<title lang="zh">16_烽烟尽处（4K）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261226162200 +0800" stop="20261226165200 +0800">
+		<title lang="zh">珍膳私享特膳粉12期</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
