@@ -16533,6 +16533,15 @@
 	<programme channel="咪咕综合体育" start="20261226184500 +0800" stop="20261226213000 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第18轮 北京首钢-广东东阳光 直播</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261226213000 +0800" stop="20261226213500 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261226213500 +0800" stop="20261226222500 +0800">
+		<title lang="zh">欧陆足球版图-英超特辑</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261226223000 +0800" stop="20261226000000 +0800">
+		<title lang="zh">英超赛场-26/27赛季 英超 第17轮 托特纳姆热刺-伯恩茅斯 直播</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -16604,6 +16613,9 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261226184500 +0800" stop="20261226213500 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第18轮 山西汾酒-青岛崂山啤酒 直播</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261226214500 +0800" stop="20261226000000 +0800">
+		<title lang="zh">UFC格斗之夜294期 主赛</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -56811,6 +56823,9 @@
 	<programme channel="newtv超级综艺" start="20261226201000 +0800" stop="20261226212600 +0800">
 		<title lang="zh">你好时光 第二季</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261226212600 +0800" stop="20261226225500 +0800">
+		<title lang="zh">笑有新生2026</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56877,6 +56892,9 @@
 	<programme channel="newtv超级体育" start="20261226193000 +0800" stop="20261226215500 +0800">
 		<title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第18轮 (北京首钢 - 广东东阳光)</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261226215500 +0800" stop="20261226225500 +0800">
+		<title lang="zh">实况录像-WTT总决赛2026 比赛 3</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56918,6 +56936,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261226191900 +0800" stop="20261226213200 +0800">
 		<title lang="zh">香港奇案</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261226213200 +0800" stop="20261226235300 +0800">
+		<title lang="zh">城中大盗</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -57005,6 +57026,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261226200300 +0800" stop="20261226204900 +0800">
 		<title lang="zh">29_扫毒风暴</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261226204900 +0800" stop="20261226213400 +0800">
+		<title lang="zh">30_扫毒风暴</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261226213400 +0800" stop="20261226221800 +0800">
+		<title lang="zh">14_故乡，别来无恙</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261226221800 +0800" stop="20261226230000 +0800">
+		<title lang="zh">15_故乡，别来无恙</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57650,6 +57680,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261226200700 +0800" stop="20261226205200 +0800">
 		<title lang="zh">21_特别行动</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261226205400 +0800" stop="20261226212400 +0800">
+		<title lang="zh">珍膳私享特膳粉12期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261226212400 +0800" stop="20261226220900 +0800">
+		<title lang="zh">22_特别行动</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261226221200 +0800" stop="20261226224700 +0800">
+		<title lang="zh">晏方益生菌冻干粉-渠道（右）</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
