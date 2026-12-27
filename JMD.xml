@@ -16242,6 +16242,12 @@
 	<programme channel="咪咕综合体育" start="20261227170500 +0800" stop="20261227184500 +0800">
 		<title lang="zh">足球世界-26/27赛季 意甲 第16轮 AC米兰-科莫</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261227185000 +0800" stop="20261227191500 +0800">
+		<title lang="zh">欧陆足球版图-英超特辑</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261227191500 +0800" stop="20261227212500 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第18轮 上海久事-新疆广汇能源 直播</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -16304,6 +16310,12 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261227154000 +0800" stop="20261227184000 +0800">
 		<title lang="zh">UFC格斗之夜295期 主赛</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261227184500 +0800" stop="20261227185500 +0800">
+		<title lang="zh">巨星面对面乒乓篇沙宾b7温特</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261227190000 +0800" stop="20261227213500 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第19轮 深圳马可波罗-南京同曦宙光 直播</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -55773,6 +55785,12 @@
 	<programme channel="newtv超级综艺" start="20261227175700 +0800" stop="20261227191300 +0800">
 		<title lang="zh">你好时光 第二季</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261227191300 +0800" stop="20261227203000 +0800">
+		<title lang="zh">此生要去的100个地方 第2季</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261227203000 +0800" stop="20261227210700 +0800">
+		<title lang="zh">诗酒又一春</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -55833,6 +55851,9 @@
 	<programme channel="newtv超级体育" start="20261227183000 +0800" stop="20261227193000 +0800">
 		<title lang="zh">实况录像-华彩2026—CMG体育记忆 7</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261227193000 +0800" stop="20261227215000 +0800">
+		<title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第19轮 (上海久事 - 新疆广汇能源)</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -55871,6 +55892,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261227175400 +0800" stop="20261227192700 +0800">
 		<title lang="zh">超时空救兵</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261227192700 +0800" stop="20261227205800 +0800">
+		<title lang="zh">血战残阳</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -55949,6 +55973,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261227181000 +0800" stop="20261227185500 +0800">
 		<title lang="zh">33_大决战</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261227185500 +0800" stop="20261227194100 +0800">
+		<title lang="zh">34_大决战</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261227194100 +0800" stop="20261227202600 +0800">
+		<title lang="zh">31_扫毒风暴</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261227202600 +0800" stop="20261227211100 +0800">
+		<title lang="zh">32_扫毒风暴</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -56584,6 +56617,18 @@
 		<title lang="zh">24_特别行动</title>
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261227181400 +0800" stop="20261227184400 +0800">
+		<title lang="zh">珍膳私享特膳粉12期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261227184400 +0800" stop="20261227193000 +0800">
+		<title lang="zh">25_特别行动</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261227193200 +0800" stop="20261227200200 +0800">
+		<title lang="zh">美好生活7期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261227200200 +0800" stop="20261227204700 +0800">
+		<title lang="zh">26_特别行动</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261227204900 +0800" stop="20261227211900 +0800">
 		<title lang="zh">珍膳私享特膳粉12期</title>
 	</programme>
 	<channel id="newtv精品体育">
