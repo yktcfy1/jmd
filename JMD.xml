@@ -16197,6 +16197,9 @@
 	<programme channel="咪咕综合体育" start="20261227103500 +0800" stop="20261227121500 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第15轮 南京同曦宙光-上海久事</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261227122000 +0800" stop="20261227130500 +0800">
+		<title lang="zh">英超精华-26/27赛季英超第14轮</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -16235,6 +16238,12 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261227100000 +0800" stop="20261227105000 +0800">
 		<title lang="zh">国球荣耀-2026WTT香港总决赛 女单半决赛 王艺迪-张本美和</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261227105000 +0800" stop="20261227110000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261227110000 +0800" stop="20261227132000 +0800">
+		<title lang="zh">一杆定音-2026斯诺克英锦赛 决赛第二阶段 特鲁姆普-吴宜泽</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -55629,6 +55638,12 @@
 	<programme channel="newtv超级综艺" start="20261227091200 +0800" stop="20261227104800 +0800">
 		<title lang="zh">笑有新生</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261227104800 +0800" stop="20261227114800 +0800">
+		<title lang="zh">国音正青春</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261227114800 +0800" stop="20261227141600 +0800">
+		<title lang="zh">中国唱将</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -55662,6 +55677,12 @@
 	<programme channel="newtv超级体育" start="20261227100000 +0800" stop="20261227113000 +0800">
 		<title lang="zh">实况录像-2026年ATP年终总决赛 决赛</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261227113000 +0800" stop="20261227123000 +0800">
+		<title lang="zh">2026/2027赛季美国职业篮球联赛-常规赛(灰熊-快船)</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261227123000 +0800" stop="20261227124500 +0800">
+		<title lang="zh">体坛快讯</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -55682,6 +55703,12 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261227094000 +0800" stop="20261227110500 +0800">
 		<title lang="zh">史前怪兽</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261227110500 +0800" stop="20261227120800 +0800">
+		<title lang="zh">加油！田大志</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261227120800 +0800" stop="20261227133800 +0800">
+		<title lang="zh">终极硬汉</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -55730,6 +55757,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261227103300 +0800" stop="20261227111900 +0800">
 		<title lang="zh">28_父辈的荣耀</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261227111900 +0800" stop="20261227120400 +0800">
+		<title lang="zh">29_父辈的荣耀</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261227120400 +0800" stop="20261227125000 +0800">
+		<title lang="zh">30_父辈的荣耀</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -56327,6 +56360,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261227102000 +0800" stop="20261227105500 +0800">
 		<title lang="zh">RINEWANN经典蚝式钻石机械腕表-渠道（右）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261227105500 +0800" stop="20261227114000 +0800">
+		<title lang="zh">33_无间（4K）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261227114200 +0800" stop="20261227121900 +0800">
+		<title lang="zh">三王圣果有机刺梨汁好物推荐</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261227121900 +0800" stop="20261227130200 +0800">
+		<title lang="zh">18_烽烟尽处（4K）</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
