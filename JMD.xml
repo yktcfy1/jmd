@@ -16944,6 +16944,9 @@
 	<programme channel="咪咕综合体育" start="20261230145000 +0800" stop="20261230145500 +0800">
 		<title lang="zh">频道宣传</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261230145500 +0800" stop="20261230163500 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第9轮 长白山恩都里-辽宁本钢</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -16985,6 +16988,9 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261230140500 +0800" stop="20261230152500 +0800">
 		<title lang="zh">网球世界-2026WTA年终总决赛 女双决赛 西尼亚科娃/汤森德-埃拉尼/保利尼</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261230153000 +0800" stop="20261230174500 +0800">
+		<title lang="zh">小众项目-2026粉力全开上海匹克球女双大奖赛</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -56721,6 +56727,9 @@
 	<programme channel="newtv超级综艺" start="20261230145100 +0800" stop="20261230160800 +0800">
 		<title lang="zh">开门大吉</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261230160800 +0800" stop="20261230172900 +0800">
+		<title lang="zh">开门迎春晚</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56772,6 +56781,9 @@
 	<programme channel="newtv超级体育" start="20261230142800 +0800" stop="20261230153000 +0800">
 		<title lang="zh">实况录像-WTT总决赛2026 比赛 3</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261230153000 +0800" stop="20261230170000 +0800">
+		<title lang="zh">实况录像-2026年ATP年终总决赛 3</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56801,6 +56813,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261230141400 +0800" stop="20261230153600 +0800">
 		<title lang="zh">机器人战警</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261230153600 +0800" stop="20261230170400 +0800">
+		<title lang="zh">特别追踪</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56864,6 +56879,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261230144800 +0800" stop="20261230153500 +0800">
 		<title lang="zh">14_亲爱的，你在哪里</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261230153500 +0800" stop="20261230162000 +0800">
+		<title lang="zh">15_亲爱的，你在哪里</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261230162000 +0800" stop="20261230170600 +0800">
+		<title lang="zh">43_大决战</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57479,6 +57500,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261230141500 +0800" stop="20261230145700 +0800">
 		<title lang="zh">35_烽烟尽处（4K）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261230145700 +0800" stop="20261230152700 +0800">
+		<title lang="zh">珍膳私享特膳粉13期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261230152700 +0800" stop="20261230161100 +0800">
+		<title lang="zh">36_烽烟尽处（4K）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261230161100 +0800" stop="20261230164100 +0800">
+		<title lang="zh">珍膳私享特膳粉13期</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
