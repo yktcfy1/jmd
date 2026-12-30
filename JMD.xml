@@ -16962,6 +16962,9 @@
 	<programme channel="咪咕综合体育" start="20261230183000 +0800" stop="20261230184000 +0800">
 		<title lang="zh">频道宣传</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261230184500 +0800" stop="20261230212500 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第20轮 山西汾酒-北京控股 直播</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -17012,6 +17015,15 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261230183000 +0800" stop="20261230183500 +0800">
 		<title lang="zh">睛彩AI速报</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261230184500 +0800" stop="20261230191000 +0800">
+		<title lang="zh">国球荣耀-2026WTT香港总决赛 混双1/4决赛 邱党/沙宾b7温特-王楚钦/孙颖莎</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261230191000 +0800" stop="20261230192000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261230192000 +0800" stop="20261230213500 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第20轮 天津先行者-南京同曦宙光 直播</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -56640,6 +56652,12 @@
 	<programme channel="newtv超级综艺" start="20261230172900 +0800" stop="20261230184600 +0800">
 		<title lang="zh">全民畅舞</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261230184600 +0800" stop="20261230200300 +0800">
+		<title lang="zh">此生要去的100个地方 第2季</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261230200300 +0800" stop="20261230212400 +0800">
+		<title lang="zh">笑有新生2026</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56703,6 +56721,9 @@
 	<programme channel="newtv超级体育" start="20261230183000 +0800" stop="20261230193000 +0800">
 		<title lang="zh">实况录像-2026年世界泳联短池游泳锦标赛 2</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261230193000 +0800" stop="20261230213000 +0800">
+		<title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第20轮 (青岛崂山啤酒 - 上海久事)</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56741,6 +56762,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261230181600 +0800" stop="20261230200900 +0800">
 		<title lang="zh">长安伏妖</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261230200900 +0800" stop="20261230214100 +0800">
+		<title lang="zh">终极死路</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56816,6 +56840,18 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261230175100 +0800" stop="20261230183700 +0800">
 		<title lang="zh">45_大决战</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261230183700 +0800" stop="20261230192200 +0800">
+		<title lang="zh">46_大决战</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261230192200 +0800" stop="20261230200400 +0800">
+		<title lang="zh">07_爱拼会赢（4K）</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261230200400 +0800" stop="20261230204500 +0800">
+		<title lang="zh">08_爱拼会赢（4K）</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261230204500 +0800" stop="20261230212700 +0800">
+		<title lang="zh">09_爱拼会赢（4K）</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57448,6 +57484,18 @@
 		<title lang="zh">面具背后08</title>
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261230180800 +0800" stop="20261230183800 +0800">
+		<title lang="zh">珍膳私享特膳粉13期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261230183800 +0800" stop="20261230192300 +0800">
+		<title lang="zh">面具背后09</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261230192300 +0800" stop="20261230195300 +0800">
+		<title lang="zh">美好生活7期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261230195300 +0800" stop="20261230203800 +0800">
+		<title lang="zh">面具背后10</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261230203800 +0800" stop="20261230210800 +0800">
 		<title lang="zh">珍膳私享特膳粉13期</title>
 	</programme>
 	<channel id="newtv精品体育">
