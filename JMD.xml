@@ -17115,6 +17115,12 @@
 	<programme channel="咪咕综合体育" start="20261231121000 +0800" stop="20261231125500 +0800">
 		<title lang="zh">英超精华-26/27赛季英超第11轮</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261231130000 +0800" stop="20261231144000 +0800">
+		<title lang="zh">足球世界-26/27赛季 西甲 第16轮 马拉加-巴塞罗那</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261231144500 +0800" stop="20261231162500 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第16轮 北京首钢-辽宁本钢</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -17159,6 +17165,9 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261231115500 +0800" stop="20261231150000 +0800">
 		<title lang="zh">小众项目-2026高尔夫尊中国公开赛 第二比赛日 下</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261231150500 +0800" stop="20261231165000 +0800">
+		<title lang="zh">小众项目-2026浪琴环球马术冠军赛维罗纳季后赛GCL超级杯半决赛</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -57336,6 +57345,9 @@
 	<programme channel="newtv超级综艺" start="20261231123100 +0800" stop="20261231134800 +0800">
 		<title lang="zh">开门大吉</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261231134800 +0800" stop="20261231152800 +0800">
+		<title lang="zh">和美之夜</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -57378,6 +57390,12 @@
 	<programme channel="newtv超级体育" start="20261231123500 +0800" stop="20261231125800 +0800">
 		<title lang="zh">艺术里的奥林匹克</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261231125800 +0800" stop="20261231140000 +0800">
+		<title lang="zh">实况录像-WTT总决赛2026 比赛 4</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261231140000 +0800" stop="20261231153000 +0800">
+		<title lang="zh">实况录像-2026年ATP年终总决赛 半决赛</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -57407,6 +57425,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261231123400 +0800" stop="20261231141600 +0800">
 		<title lang="zh">雨天的妖怪</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261231141600 +0800" stop="20261231154200 +0800">
+		<title lang="zh">陈真之拳镇山河</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -57461,6 +57482,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261231124400 +0800" stop="20261231133000 +0800">
 		<title lang="zh">17_爱情有烟火</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261231133000 +0800" stop="20261231141700 +0800">
+		<title lang="zh">16_亲爱的，你在哪里</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261231141700 +0800" stop="20261231150300 +0800">
+		<title lang="zh">17_亲爱的，你在哪里</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261231150300 +0800" stop="20261231154800 +0800">
+		<title lang="zh">18_亲爱的，你在哪里</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -58070,6 +58100,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261231124100 +0800" stop="20261231132400 +0800">
 		<title lang="zh">38_烽烟尽处（4K）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261231132400 +0800" stop="20261231135400 +0800">
+		<title lang="zh">美好生活7期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261231135400 +0800" stop="20261231143900 +0800">
+		<title lang="zh">39_烽烟尽处（4K）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261231143900 +0800" stop="20261231150900 +0800">
+		<title lang="zh">珍膳私享特膳粉13期</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
