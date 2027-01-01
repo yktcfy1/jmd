@@ -52548,6 +52548,9 @@
 	<programme channel="newtv超级综艺" start="20270101145700 +0800" stop="20270101162900 +0800">
 		<title lang="zh">开门迎春晚2027</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20270101162900 +0800" stop="20270101173300 +0800">
+		<title lang="zh">综艺喜乐汇</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -52595,6 +52598,12 @@
 	</programme>
 	<programme channel="newtv超级体育" start="20270101140000 +0800" stop="20270101153000 +0800">
 		<title lang="zh">实况录像-2026年ATP年终总决赛 决赛</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20270101153000 +0800" stop="20270101160000 +0800">
+		<title lang="zh">实况录像-2026年国际篮联三人篮球世界巡回赛总决赛 1</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20270101160000 +0800" stop="20270101170000 +0800">
+		<title lang="zh">健康舞起来-首届CMG广场舞大赛-总决赛3 健身操舞</title>
 	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
@@ -52688,6 +52697,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20270101142300 +0800" stop="20270101150900 +0800">
 		<title lang="zh">22_亲爱的，你在哪里</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20270101150900 +0800" stop="20270101155500 +0800">
+		<title lang="zh">23_亲爱的，你在哪里</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20270101155500 +0800" stop="20270101164100 +0800">
+		<title lang="zh">02_问心</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -53306,6 +53321,12 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20270101143000 +0800" stop="20270101151500 +0800">
 		<title lang="zh">06_女人的抗战</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270101151900 +0800" stop="20270101154900 +0800">
+		<title lang="zh">珍膳私享特膳粉14期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270101154900 +0800" stop="20270101163400 +0800">
+		<title lang="zh">07_女人的抗战</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
