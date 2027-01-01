@@ -15462,11 +15462,23 @@
 	<programme channel="咪咕综合体育" start="20270102000000 +0800" stop="20270102005500 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第13轮 辽宁本钢-天津先行者</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20270102010000 +0800" stop="20270102015500 +0800">
+		<title lang="zh">纪录片曼联92班第二季 第二集</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20270102020500 +0800" stop="20270102034500 +0800">
+		<title lang="zh">英超赛场-26/27赛季 英超 第15轮 曼城-切尔西</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
 	<programme channel="咪咕足球" start="20270102001000 +0800" stop="20270102023000 +0800">
 		<title lang="zh">一杆定音-2026斯诺克冠中冠 决赛第一阶段 克里斯b7韦克林-凯伦b7威尔逊</title>
+	</programme>
+	<programme channel="咪咕足球" start="20270102023000 +0800" stop="20270102024000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20270102024000 +0800" stop="20270102035500 +0800">
+		<title lang="zh">国球荣耀-2026国际乒联混合团体世界杯 小组循环赛 中国-新加坡</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -36306,6 +36318,93 @@
 	<programme channel="翡翠台" start="20270102051500 +0800" stop="20270102060000 +0800">
 		<title lang="zh">鮮美湛江美景遊[粵]</title>
 	</programme>
+	<programme channel="翡翠台" start="20270102060000 +0800" stop="20270102074500 +0800">
+		<title lang="zh">香港早晨[粵] 及 環球新聞檔案[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102074500 +0800" stop="20270102090000 +0800">
+		<title lang="zh">香港早晨[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102090000 +0800" stop="20270102100000 +0800">
+		<title lang="zh">大師級大觀園[粵/英]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102100000 +0800" stop="20270102103000 +0800">
+		<title lang="zh">打死不離父子兵[粵/英]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102103000 +0800" stop="20270102113000 +0800">
+		<title lang="zh">部落探秘[粵/普]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102113000 +0800" stop="20270102120000 +0800">
+		<title lang="zh">如果這樣生活[粵] 及 潮流生活誌之時尚頭條[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102120000 +0800" stop="20270102123000 +0800">
+		<title lang="zh">兄弟姊妹去旅行[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102123000 +0800" stop="20270102130000 +0800">
+		<title lang="zh">周六聊Teen谷[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102130000 +0800" stop="20270102131500 +0800">
+		<title lang="zh">午間新聞[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102131500 +0800" stop="20270102132000 +0800">
+		<title lang="zh">警聲百二秒 IV[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102132000 +0800" stop="20270102142000 +0800">
+		<title lang="zh">福祿壽訓練學院[粵][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102142000 +0800" stop="20270102152000 +0800">
+		<title lang="zh">芷珊約您[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102152000 +0800" stop="20270102155500 +0800">
+		<title lang="zh">寵你一世[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102155500 +0800" stop="20270102160000 +0800">
+		<title lang="zh">勁歌推介[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102160000 +0800" stop="20270102163000 +0800">
+		<title lang="zh">星光魔法[粵/日]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102163000 +0800" stop="20270102170000 +0800">
+		<title lang="zh">Hands Up[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102170000 +0800" stop="20270102173000 +0800">
+		<title lang="zh">動物超能力[粵/英]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102173000 +0800" stop="20270102180000 +0800">
+		<title lang="zh">櫻桃小丸子[粵/日]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102180000 +0800" stop="20270102182500 +0800">
+		<title lang="zh">冀味兒[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102182500 +0800" stop="20270102183000 +0800">
+		<title lang="zh">潮流生活誌之時尚頭條[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102183000 +0800" stop="20270102185500 +0800">
+		<title lang="zh">六點半新聞報道[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102185500 +0800" stop="20270102190000 +0800">
+		<title lang="zh">農本方感冒沖劑呈獻:天氣報告[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102190000 +0800" stop="20270102193000 +0800">
+		<title lang="zh">新聞透視[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102193000 +0800" stop="20270102200000 +0800">
+		<title lang="zh">東張西望[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102200000 +0800" stop="20270102203000 +0800">
+		<title lang="zh">大同之路[粵/普]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102203000 +0800" stop="20270102231500 +0800">
+		<title lang="zh">盲探[粵][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102231500 +0800" stop="20270102233000 +0800">
+		<title lang="zh">晚間新聞[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102233000 +0800" stop="20270102233500 +0800">
+		<title lang="zh">農本方感冒沖劑呈獻:天氣報告[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20270102233500 +0800" stop="20270102235900 +0800">
+		<title lang="zh">香港賽馬會特約：J Sport[粵] 及 潮流生活誌之時尚頭條[粵]</title>
+	</programme>
 	<channel id="肇庆新闻">
 		<display-name lang="zh">肇庆新闻</display-name>
 	</channel>
@@ -47547,41 +47646,14 @@
 	<channel id="newtv超级综艺">
 		<display-name lang="zh">NEWTV超级综艺</display-name>
 	</channel>
-	<programme channel="newtv超级综艺" start="20270102000000 +0800" stop="20270102020000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="newtv超级综艺" start="20270102011000 +0800" stop="20270102015600 +0800">
+		<title lang="zh">21_亲爱的，你在哪里</title>
 	</programme>
-	<programme channel="newtv超级综艺" start="20270102020000 +0800" stop="20270102040000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="newtv超级综艺" start="20270102015600 +0800" stop="20270102024300 +0800">
+		<title lang="zh">22_亲爱的，你在哪里</title>
 	</programme>
-	<programme channel="newtv超级综艺" start="20270102060000 +0800" stop="20270102080000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级综艺" start="20270102080000 +0800" stop="20270102100600 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级综艺" start="20270102100600 +0800" stop="20270102120000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级综艺" start="20270102120000 +0800" stop="20270102140000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级综艺" start="20270102140000 +0800" stop="20270102160000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级综艺" start="20270102160000 +0800" stop="20270102180000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级综艺" start="20270102180000 +0800" stop="20270102190000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级综艺" start="20270102190000 +0800" stop="20270102200000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级综艺" start="20270102200000 +0800" stop="20270102220000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级综艺" start="20270102220000 +0800" stop="20270102235900 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="newtv超级综艺" start="20270102024300 +0800" stop="20270102032900 +0800">
+		<title lang="zh">23_亲爱的，你在哪里</title>
 	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
@@ -47589,83 +47661,32 @@
 	<programme channel="newtv超级体育" start="20270102000500 +0800" stop="20270102010600 +0800">
 		<title lang="zh">实况录像-2026年世界举重锦标赛 5</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20270102010600 +0800" stop="20270102023600 +0800">
+		<title lang="zh">国际足球赛场-26-27赛季英超联赛第15轮 阿森纳—伯恩茅斯</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20270102023600 +0800" stop="20270102040000 +0800">
+		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第19轮 上海久事—新疆广汇能源</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
-	<programme channel="newtv超级电影" start="20270102000000 +0800" stop="20270102020000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="newtv超级电影" start="20270102002600 +0800" stop="20270102021400 +0800">
+		<title lang="zh">开罗宣言</title>
 	</programme>
-	<programme channel="newtv超级电影" start="20270102020000 +0800" stop="20270102040000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电影" start="20270102060000 +0800" stop="20270102080000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电影" start="20270102080000 +0800" stop="20270102100600 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电影" start="20270102100600 +0800" stop="20270102120000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电影" start="20270102120000 +0800" stop="20270102140000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电影" start="20270102140000 +0800" stop="20270102160000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电影" start="20270102160000 +0800" stop="20270102180000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电影" start="20270102180000 +0800" stop="20270102190000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电影" start="20270102190000 +0800" stop="20270102200000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电影" start="20270102200000 +0800" stop="20270102220000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电影" start="20270102220000 +0800" stop="20270102235900 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="newtv超级电影" start="20270102021400 +0800" stop="20270102034200 +0800">
+		<title lang="zh">鲨卷风5：全球鲨暴</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
 	</channel>
-	<programme channel="newtv超级电视剧" start="20270102000000 +0800" stop="20270102020000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="newtv超级电视剧" start="20270102010800 +0800" stop="20270102015500 +0800">
+		<title lang="zh">24_玫瑰的故事</title>
 	</programme>
-	<programme channel="newtv超级电视剧" start="20270102020000 +0800" stop="20270102040000 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="newtv超级电视剧" start="20270102015500 +0800" stop="20270102024100 +0800">
+		<title lang="zh">25_玫瑰的故事</title>
 	</programme>
-	<programme channel="newtv超级电视剧" start="20270102060000 +0800" stop="20270102080000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电视剧" start="20270102080000 +0800" stop="20270102100600 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电视剧" start="20270102100600 +0800" stop="20270102120000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电视剧" start="20270102120000 +0800" stop="20270102140000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电视剧" start="20270102140000 +0800" stop="20270102160000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电视剧" start="20270102160000 +0800" stop="20270102180000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电视剧" start="20270102180000 +0800" stop="20270102190000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电视剧" start="20270102190000 +0800" stop="20270102200000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电视剧" start="20270102200000 +0800" stop="20270102220000 +0800">
-		<title lang="zh">精彩节目</title>
-	</programme>
-	<programme channel="newtv超级电视剧" start="20270102220000 +0800" stop="20270102235900 +0800">
-		<title lang="zh">精彩节目</title>
+	<programme channel="newtv超级电视剧" start="20270102024100 +0800" stop="20270102032800 +0800">
+		<title lang="zh">26_玫瑰的故事</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -48218,6 +48239,18 @@
 	</channel>
 	<programme channel="newtv金牌综艺" start="20270102000100 +0800" stop="20270102003100 +0800">
 		<title lang="zh">珍膳私享特膳粉14期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102011600 +0800" stop="20270102011700 +0800">
+		<title lang="zh">《与经典同行》泉州寒假亲子研学</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102011900 +0800" stop="20270102014900 +0800">
+		<title lang="zh">珍膳私享特膳粉14期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102014900 +0800" stop="20270102023400 +0800">
+		<title lang="zh">08_天堑1949</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102023400 +0800" stop="20270102031900 +0800">
+		<title lang="zh">09_天堑1949</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
