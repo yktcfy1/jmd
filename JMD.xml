@@ -16929,6 +16929,15 @@
 	<programme channel="咪咕足球" start="20270102192000 +0800" stop="20270102213500 +0800">
 		<title lang="zh">当燃CBA-26/27赛季常规赛第21轮 广东东阳光-北京控股 直播</title>
 	</programme>
+	<programme channel="咪咕足球" start="20270102213500 +0800" stop="20270102214500 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20270102214500 +0800" stop="20270102215500 +0800">
+		<title lang="zh">巨星面对面乒乓篇沙宾b7温特</title>
+	</programme>
+	<programme channel="咪咕足球" start="20270102220000 +0800" stop="20270102000000 +0800">
+		<title lang="zh">小众项目-26/27赛季国际马联场地障碍世界杯 西欧联赛斯图加特站</title>
+	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
 	</channel>
@@ -56508,6 +56517,12 @@
 	<programme channel="newtv超级综艺" start="20270102194000 +0800" stop="20270102211000 +0800">
 		<title lang="zh">笑有新生2026</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20270102211000 +0800" stop="20270102221100 +0800">
+		<title lang="zh">跟着春晚游中国</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20270102221100 +0800" stop="20270102224700 +0800">
+		<title lang="zh">诗酒又一春</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56571,6 +56586,9 @@
 	<programme channel="newtv超级体育" start="20270102193000 +0800" stop="20270102215500 +0800">
 		<title lang="zh">2026/2027赛季中国男子篮球职业联赛-常规赛第21轮 (广东东阳光 - 北京控股)</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20270102215500 +0800" stop="20270102000000 +0800">
+		<title lang="zh">2026/2027意大利足球甲级联赛-第17轮 (佛罗伦萨—拉齐奥)</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56615,6 +56633,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20270102192600 +0800" stop="20270102205700 +0800">
 		<title lang="zh">独立日大电影</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20270102205700 +0800" stop="20270102223900 +0800">
+		<title lang="zh">怒火冲天</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56696,6 +56717,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20270102200100 +0800" stop="20270102204200 +0800">
 		<title lang="zh">17_爱拼会赢（4K）</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20270102204200 +0800" stop="20270102212400 +0800">
+		<title lang="zh">18_爱拼会赢（4K）</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20270102212400 +0800" stop="20270102221000 +0800">
+		<title lang="zh">04_此刻的生活</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20270102221000 +0800" stop="20270102225600 +0800">
+		<title lang="zh">05_此刻的生活</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57344,6 +57374,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20270102200700 +0800" stop="20270102205200 +0800">
 		<title lang="zh">面具背后25</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102205600 +0800" stop="20270102212600 +0800">
+		<title lang="zh">珍膳私享特膳粉14期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102212600 +0800" stop="20270102221100 +0800">
+		<title lang="zh">面具背后26</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102221400 +0800" stop="20270102224900 +0800">
+		<title lang="zh">壮龙培元四参超细粉-渠道（右）</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
