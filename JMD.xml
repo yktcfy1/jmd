@@ -16710,6 +16710,9 @@
 	<programme channel="咪咕综合体育" start="20270102122000 +0800" stop="20270102130500 +0800">
 		<title lang="zh">英超精华-26/27赛季英超第14轮</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20270102131000 +0800" stop="20270102145000 +0800">
+		<title lang="zh">足球世界-26/27赛季 意甲 第13轮 科莫-尤文图斯</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -56148,6 +56151,12 @@
 	<programme channel="newtv超级综艺" start="20270102114200 +0800" stop="20270102125900 +0800">
 		<title lang="zh">全民畅舞</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20270102125900 +0800" stop="20270102142700 +0800">
+		<title lang="zh">味你而来拾鲜季</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20270102142700 +0800" stop="20270102155100 +0800">
+		<title lang="zh">CMG冬日歌会</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56187,6 +56196,15 @@
 	<programme channel="newtv超级体育" start="20270102120000 +0800" stop="20270102123500 +0800">
 		<title lang="zh">体坛快讯</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20270102123500 +0800" stop="20270102125800 +0800">
+		<title lang="zh">艺术里的奥林匹克</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20270102125800 +0800" stop="20270102143000 +0800">
+		<title lang="zh">实况录像-2026年国际乒联混合团体世界杯 半决赛</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20270102143000 +0800" stop="20270102153000 +0800">
+		<title lang="zh">健康舞起来-首届CMG广场舞大赛-总决赛4 广场舞</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56216,6 +56234,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20270102121100 +0800" stop="20270102134100 +0800">
 		<title lang="zh">心里有数</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20270102134100 +0800" stop="20270102145600 +0800">
+		<title lang="zh">六扇门之嫣州八艳</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56267,6 +56288,15 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20270102122600 +0800" stop="20270102131200 +0800">
 		<title lang="zh">25_爱情有烟火</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20270102131200 +0800" stop="20270102135800 +0800">
+		<title lang="zh">24_亲爱的，你在哪里</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20270102135800 +0800" stop="20270102144400 +0800">
+		<title lang="zh">25_亲爱的，你在哪里</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20270102144400 +0800" stop="20270102153000 +0800">
+		<title lang="zh">26_亲爱的，你在哪里</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -56879,6 +56909,15 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20270102121300 +0800" stop="20270102125000 +0800">
 		<title lang="zh">三王圣果有机刺梨汁好物推荐</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102125000 +0800" stop="20270102133500 +0800">
+		<title lang="zh">09_女人的抗战</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102133800 +0800" stop="20270102140800 +0800">
+		<title lang="zh">美好生活8期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102140800 +0800" stop="20270102145300 +0800">
+		<title lang="zh">10_女人的抗战</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
